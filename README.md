@@ -1,8 +1,11 @@
 # To-Do List
 
-A to-do list app built with React and Vite. Tasks are saved to a MockAPI backend, so they persist between reloads.
+![To-Do-List live site](https://github.com/user-attachments/assets/09235c51-6b11-492f-b963-9edf22fc9de5)
 
 **Live demo:** https://to-do-list-eta-one-78.vercel.app
+
+A to-do list app built with React and Vite. Tasks are saved to a MockAPI backend, so they persist between reloads.
+
 
 ## What works
 
