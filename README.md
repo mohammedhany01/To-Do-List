@@ -1,6 +1,6 @@
 # To-Do List
 
-![To-Do-List live site](https://github.com/user-attachments/assets/09235c51-6b11-492f-b963-9edf22fc9de5)
+![To-Do-List live site](https://github.com/user-attachments/assets/eba73fea-fbb6-4d90-b35f-e3ad524b0f58)
 
 **Live demo:** https://to-do-list-eta-one-78.vercel.app
 
